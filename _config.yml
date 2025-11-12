@@ -1,0 +1,24 @@
+# Site settings
+title: "Nexa Legal Documents"
+description: "Privacy Policy, Terms of Service, and legal information for Nexa cognitive support app"
+baseurl: ""  # Will be set to /nexa-legal-docs if using GitHub Pages
+url: ""  # Will be set to your GitHub Pages URL
+
+# Build settings
+markdown: kramdown
+theme: minima
+
+# Exclude files from build
+exclude:
+  - README.md
+  - .gitignore
+  - .git
+
+# SEO and metadata
+lang: en
+author: "Nexa Team"
+
+# Plugins
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
